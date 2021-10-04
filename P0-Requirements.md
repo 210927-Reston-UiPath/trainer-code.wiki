@@ -1,8 +1,19 @@
-# Robotic Shopping Assistant
+# P0
+## Deadline
+* Wednesday, October 13, 2021
+* @ 10 EST
+***
+## Repo Format
+- Repo Name: LastName_FirstInitial-P0
+- Ex: Nolasco_M-P0
+- Readme.md should contain the P0 specs checked with what you've accomplished so far
+***
+# P0 Project Specs
+***
+# Robotic Shopping Assistant 
 Say hello to RoSA. Your robot shopping assistant! Helping you with your client's groceries. 
 
 ***
-
 
 ## MVP Functionalities
 - [ ] Robot should be able to take client shopping lists and place orders on the appropriate vendors
