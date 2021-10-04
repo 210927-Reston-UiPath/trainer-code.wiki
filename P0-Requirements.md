@@ -37,4 +37,4 @@ Say hello to RoSA. Your robot shopping assistant! Helping you with your client's
 - [ ] Automations should have exception handling enabled
 
 ## Tech Stack
-- [ ] UiPath Studio
+- UiPath Studio
