@@ -29,6 +29,7 @@ Say hello to RoSA 2.0. Your robot shopping assistant! Helping you with your clie
 - [ ] Notify clients about vendor discounts/sales
 - [ ] Any other extra features that would improve UX
 - [ ] Send client expense report in excel format
+- [ ] Personal shop gives you some form of receipt after purchase
 
 ## Constraints
 - [ ] Client information should be stored in a DB
@@ -36,6 +37,7 @@ Say hello to RoSA 2.0. Your robot shopping assistant! Helping you with your clie
 - [ ] Expense Reports should be stored in a DB
 - [ ] Automations should have exception handling enabled
 - [ ] DB tables should be 3NF
+
 
 ## Tech Stack
 - UiPath Studio
