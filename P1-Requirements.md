@@ -30,6 +30,7 @@ Say hello to RoSA 2.0. Your robot shopping assistant! Helping you with your clie
 - [ ] Any other extra features that would improve UX
 - [ ] Send client expense report in excel format
 - [ ] Personal shop gives you some form of receipt after purchase
+- [ ] Shopping groups for clients based on some schedule
 
 ## Constraints
 - [ ] Client information should be stored in a DB
