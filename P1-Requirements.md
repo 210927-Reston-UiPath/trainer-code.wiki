@@ -28,6 +28,7 @@ Say hello to RoSA 2.0. Your robot shopping assistant! Helping you with your clie
 - [ ] Sending emails to clients about their shopping order
 - [ ] Notify clients about vendor discounts/sales
 - [ ] Any other extra features that would improve UX
+- [ ] Send client expense report in excel format
 
 ## Constraints
 - [ ] Client information should be stored in a DB
